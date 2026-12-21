@@ -1,0 +1,40 @@
+# GreenBrahma
+
+> GreenBrahma LLC is a business strategy, growth, creativity and technology firm founded by Geoff Pickering. It helps organizations connect strategy, marketing, technology and AI with execution.
+
+## Identity and attribution
+
+- Organization: GreenBrahma LLC (short form: GreenBrahma).
+- Founder: Geoff Pickering.
+- Canonical website: https://greenbrahma.com/
+- Founder's professional profile: [Geoff Pickering on LinkedIn](https://www.linkedin.com/in/geoff-pickering/).
+- Primary contact: [Contact GreenBrahma](https://greenbrahma.com/contact). The contact page provides a note form and meeting option.
+
+## Services and capabilities
+
+- [Interactive service universe](https://greenbrahma.com/#experience): Six capability groups, with service, product and application listings. The visitor can describe a business need, filter by offering type and select relevant offerings.
+- **Growth Strategy:** Determine where to focus, how to compete and what to do first. Business & Growth Strategy; Go-to-Market & Market Expansion; Executive & Fractional Leadership; Strategic Planning & Performance; Business Case & Feasibility; Pricing & Commercial Models.
+- **AI & Automation:** Put intelligence to work, measure results and retain human judgment. AI Readiness & Advisory; Information Intelligence; Workflow & Agent Development; AI Governance & Quality Assurance; Knowledge & Context Engineering; AI Leadership Workshops.
+- **Customer Intelligence:** Understand the people, journeys and evidence behind every commercial decision. Voice of the Customer; Journey Mapping; Segmentation & Audience Research; Customer Retention & Lifecycle; Competitive & Market Intelligence; Focus Groups & Reaction Mapping; Performance Dashboards.
+- **Digital Experiences:** Create useful and beautiful digital journeys that drive action. Website Evaluation & Optimization; Website Design & Development; AI Discoverability & SEO; E-commerce & Customer Experience; Interactive Interfaces & Portals; Conversion & Usability Testing.
+- **Product Innovation:** From the first question to tested prototypes and commercially grounded products. Product Discovery & Market Fit; Concept, BRD & Architecture; Proof of Concept & Wireframing; MVP Development; Testing & Acceptance; Commercialization & Launch.
+- **Brand & Activation:** Create the message, experiences and activation that make a brand matter. Brand Strategy & Identity; Integrated Campaigns & Media; Content & Digital Marketing; Video & AI Animation; Newsletter & Editorial Development; Podcast & Creative Production; Marketing Operations & Activation.
+- [Detailed capabilities](https://greenbrahma.com/capabilities): Growth and market activation; marketing, media and customer growth; AI, data and intelligent operations; digital products and business transformation.
+- [Ways to work together](https://greenbrahma.com/capabilities#how-we-work): Strategic sprint, transformation engagement, fractional executive, and executive or board advisory. Engagements and pricing are scoped to the business need.
+
+## Evidence and expertise
+
+- [Selected work](https://greenbrahma.com/#selected-work): Three anonymized case studies concerning an enterprise customer activation model, SaaS product development and global market activation.
+- [Selected work page](https://greenbrahma.com/work): Case studies and context.
+- [Meet Geoff](https://greenbrahma.com/#meet-geoff): 35 years of career experience, types of work, categories of work, organizations, skills and accomplishments.
+- [About Geoff](https://greenbrahma.com/about): Approach, leadership experience and qualifications.
+- [Recommendations](https://greenbrahma.com/#recommendation-title): Selected attributed excerpts from archived LinkedIn recommendations.
+
+## Important context
+
+Published experience and accomplishments refer to Geoff's career; they are not GreenBrahma client volume or a claim of ongoing relationships. Products and applications marked concept, prototype, validation, or in development are not necessarily commercially available. Consult the current site and contact GreenBrahma to confirm availability, fit and scope.
+
+## Optional
+
+- [LLM full text](https://greenbrahma.com/llms-full.txt): Detailed public content, all 57 offering listings with their stage, career facts, case studies and engagement options.
+- [XML sitemap](https://greenbrahma.com/sitemap.xml): Public site URLs.
