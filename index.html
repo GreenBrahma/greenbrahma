@@ -43,22 +43,22 @@ dialog{width:min(700px,calc(100% - 26px));max-height:90dvh;overflow:auto;border:
 
 .gb-skip{position:absolute;left:12px;top:0;z-index:1000;padding:10px 15px;background:#f9f8f3;color:#193123;transform:translateY(-120%)}.gb-skip:focus{transform:none}.gb-noscript{padding:22px;color:#e3f0df}.gb-noscript a{color:#b0ed91}
 
-/* Digital Genesis: an isolated, viewport-sized opening stage.
-   Never let document height or browser zoom determine the film crop. */
+/* Digital Genesis: edge-to-edge cinema within an isolated viewport.
+   Preserve the central action on unusually narrow or wide screens. */
 html.intro-playing,html.intro-playing body{overflow:hidden;overscroll-behavior:none}
 html.intro-playing{scroll-behavior:auto}
-.intro{position:fixed;inset:0;width:100%;height:100dvh;max-height:100dvh;z-index:1000;display:grid;grid-template-rows:minmax(0,1fr) auto;place-items:stretch;background:#020806;isolation:isolate;overflow:hidden;opacity:1;visibility:visible;transition:none}
+.intro{position:fixed;inset:0;width:100%;height:100dvh;max-height:100dvh;z-index:1000;display:block;background:#020806;isolation:isolate;overflow:hidden;opacity:1;visibility:visible;transition:none}
 .intro[hidden]{display:none}
 .intro.out{opacity:1;visibility:visible;pointer-events:none}
-.intro-media{position:relative;min-width:0;min-height:0;width:100%;height:100%;overflow:hidden;background:#020806;transition:opacity .32s ease}
-.intro .intro-media video,.intro .intro-media canvas{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.intro-media{position:absolute;inset:0;min-width:0;min-height:0;width:100%;height:100%;overflow:hidden;background:#020806;transition:opacity .32s ease}
+.intro .intro-media video,.intro .intro-media canvas{position:absolute;inset:0;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:cover;object-position:center}
+/* On extreme aspect ratios, maintain the drop and ripple composition instead of aggressively cropping. */
+@media(max-aspect-ratio:6/5),(min-aspect-ratio:21/9){.intro .intro-media video{object-fit:contain}.intro-media{background:#020806}}
 .intro.out .intro-media,.intro.out .intro-overlay{opacity:0}
-.intro-overlay{position:relative;inset:auto;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:12px clamp(16px,4vw,56px) max(12px,env(safe-area-inset-bottom));background:#020806;border-top:1px solid #153124;pointer-events:auto;transition:opacity .32s ease}
-.intro-name{margin:0;font-size:13px}
-.intro-controls{gap:12px}
-.intro-controls button{white-space:nowrap;min-height:44px}
-.progress{min-width:36px;max-width:320px}
-@media(max-height:420px){.intro-overlay{padding:7px 14px;gap:4px}.intro-name{font-size:12px}.intro-controls button{padding:7px 12px}}
+.intro-overlay{position:absolute;inset:auto 0 0 auto;display:flex;justify-content:flex-end;align-items:flex-end;padding:0 max(clamp(16px,3vw,42px),env(safe-area-inset-right)) max(clamp(16px,3vh,32px),env(safe-area-inset-bottom));background:none;border:0;pointer-events:none;transition:opacity .32s ease}
+.intro-controls{justify-content:flex-end;gap:0}
+.intro-controls button{white-space:nowrap;min-height:44px;box-shadow:0 4px 22px #0008}
+@media(max-height:420px){.intro-overlay{padding:0 14px 10px}.intro-controls button{padding:7px 12px}}
 /* The cards have their own clipped interaction viewport; controls sit in
    normal flow beneath it so panning and scaling cannot cover them. */
 .universe{display:flex;flex-direction:column;align-items:stretch;justify-content:center;min-height:0;padding:20px clamp(14px,2.4vw,42px) 24px;gap:12px}
@@ -241,7 +241,7 @@ html.intro-playing{scroll-behavior:auto}
 
 </main>
 <footer class="subfooter"><span>GreenBrahma LLC</span><button id="replay" class="replay">↻ Replay Digital Genesis</button><div><a href="#selected-work">Selected work</a> · <a href="#meet-geoff">Meet Geoff</a> · <a href="https://greenbrahma.com/contact">Contact</a> · <a href="/llms.txt" type="text/plain">LLM index</a> · <a href="/llms-full.txt" type="text/plain">LLM full text</a></div></footer>
-<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Digital Genesis introduction" hidden><div class="intro-media"><canvas id="fallback" aria-hidden="true"></canvas><video id="film" muted playsinline preload="metadata" aria-label="Digital Genesis — still water, a single droplet, and a digital explosion"><source src="https://videogen.vidiq.com/945642d9-daae-4bdf-83d7-573af475b2c6/76893f9c-89bd-4662-8743-ed92a51fd373_minimax-475422571598050_4985b5b0-3d52-4758-938c-34a3c6720a92.mp4" type="video/mp4"></video></div><div class="intro-overlay"><div class="intro-name">Digital Genesis</div><div class="intro-controls"><div class="progress" aria-hidden="true"><span id="progress"></span></div><button id="skip" type="button">Explore now <span aria-hidden="true">→</span></button></div></div></div>
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Digital Genesis introduction" hidden><div class="intro-media"><canvas id="fallback" aria-hidden="true"></canvas><video id="film" muted playsinline preload="metadata" aria-label="Digital Genesis — still water, a single droplet, and a digital explosion"><source src="https://videogen.vidiq.com/945642d9-daae-4bdf-83d7-573af475b2c6/76893f9c-89bd-4662-8743-ed92a51fd373_minimax-475422571598050_4985b5b0-3d52-4758-938c-34a3c6720a92.mp4" type="video/mp4"></video></div><div class="intro-overlay"><div class="intro-controls"><button id="skip" type="button">Explore now <span aria-hidden="true">→</span></button></div></div></div>
 <dialog id="detail" aria-labelledby="detailTitle"><div class="d-head"><div><div class="mini" id="detailType">Explore offerings</div><h2 id="detailTitle"></h2><p id="detailDesc"></p></div><button class="close" data-close aria-label="Close">×</button></div><div class="d-body" id="detailBody"></div><div class="d-footer"><span id="detailCount">0 items selected</span><button id="reviewSelection">Review selection →</button></div></dialog>
 <dialog id="selection" aria-labelledby="selectionTitle"><div class="d-head"><div><div class="mini">Make it yours</div><h2 id="selectionTitle">Your selection</h2><p>Bring your choices into one conversation with GreenBrahma.</p></div><button class="close" data-close aria-label="Close">×</button></div><div class="d-body"><div id="picked"></div><h3 class="section-title">How would you like to work together?</h3><div class="engagement-grid" id="engagementForms"></div><p class="subtle" style="color:#526b58">Nothing is sent until you choose to contact us. Copy your brief to use in the contact form.</p><div class="status" id="copyStatus" role="status"></div></div><div class="d-footer"><button id="copyBrief">Copy my brief</button><a href="https://greenbrahma.com/contact" target="_blank" rel="noopener">Talk with Geoff ↗</a></div></dialog>
 <script>
@@ -342,7 +342,7 @@ function glow(c,x,y,r,col){if(r<=0)return;const g=c.createRadialGradient(x,y,0,x
 function starSize(){dpr=Math.min(2,devicePixelRatio);sw=star.clientWidth;sh=star.clientHeight;star.width=sw*dpr;star.height=sh*dpr;paintSpace(0)}
 function paintSpace(t){ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,sw,sh);let X=sw*.51,Y=sh*.47,R=Math.max(sw,sh)*.62;glow(ctx,X,Y,R*.54,'rgba(63,213,95,.14)');ctx.save();ctx.translate(X,Y);ctx.globalCompositeOperation='lighter';for(let i=0;i<6;i++){ctx.strokeStyle='rgba(103,213,133,'+(0.06-i*.006)+')';ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(0,0,(i+1)*R*.15,(i+1)*R*.062,-.43,0,Math.PI*2);ctx.stroke()}for(let p of points){let a=p.a+.012*Math.sin(t*.0005+p.k*6),r=R*p.r,x=Math.cos(a)*r,y=Math.sin(a)*r*.77;ctx.fillStyle='rgba(111,242,142,'+(.1+p.k*.48)+')';if(p.k>.90){ctx.font=(7+p.sz*4)+'px monospace';ctx.fillText(p.bit,x,y)}else ctx.fillRect(x,y,p.sz,p.sz);if(p.k>.92){ctx.strokeStyle='rgba(91,215,117,.12)';ctx.beginPath();ctx.moveTo(x*.76,y*.76);ctx.lineTo(x,y);ctx.stroke()}}glow(ctx,0,0,R*.035,'rgba(174,255,178,.8)');glow(ctx,0,0,R*.008,'#fff');ctx.restore()}
 let starTimer;function ambient(t){paintSpace(t);if(!motion.matches)starTimer=requestAnimationFrame(ambient)}new ResizeObserver(starSize).observe(star);starSize();if(!motion.matches)starTimer=requestAnimationFrame(ambient);
-const intro=$('#intro'),film=$('#film'),fc=$('#fallback'),fctx=fc.getContext('2d'),prog=$('#progress');let introStart=0,introId=0,sourcePlaying=false,finishing=false;function fallbackSize(){const dx=Math.min(2,devicePixelRatio);let fw=Math.max(1,Math.floor(fc.clientWidth*dx)),fh=Math.max(1,Math.floor(fc.clientHeight*dx));if(fc.width!==fw||fc.height!==fh){fc.width=fw;fc.height=fh}return dx}
+const intro=$('#intro'),film=$('#film'),fc=$('#fallback'),fctx=fc.getContext('2d');let introStart=0,introId=0,sourcePlaying=false,finishing=false;function fallbackSize(){const dx=Math.min(2,devicePixelRatio);let fw=Math.max(1,Math.floor(fc.clientWidth*dx)),fh=Math.max(1,Math.floor(fc.clientHeight*dx));if(fc.width!==fw||fc.height!==fh){fc.width=fw;fc.height=fh}return dx}
 function drawFallback(t){const dx=fallbackSize(),w=fc.width/dx,h=fc.height/dx,c=fctx,X=w/2,hy=h*.59,r=Math.min(w,h)*.063;c.setTransform(dx,0,0,dx,0,0);c.fillStyle='#020806';c.fillRect(0,0,w,h);let fade=1-Math.max(0,Math.min(1,(t-9.5)/4));c.save();c.globalAlpha=fade;const g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,'#020705');g.addColorStop(.59,'#0a2219');g.addColorStop(.60,'#0b2a21');g.addColorStop(1,'#020806');c.fillStyle=g;c.fillRect(0,0,w,h);glow(c,X,hy,Math.min(w,h)*.7,'rgba(39,115,72,.21)');c.strokeStyle='#295d40';c.lineWidth=.7;c.beginPath();c.moveTo(0,hy);c.lineTo(w,hy);c.stroke();if(t>=6.8){for(let j=0;j<7;j++){let q=(t-6.8-j*.18);if(q<0)continue;const rad=30+q*w*.20;c.strokeStyle='rgba(144,231,162,'+Math.max(0,.6-q*.1)+')';c.beginPath();c.ellipse(X,hy,rad,rad*.15,0,0,Math.PI*2);c.stroke()}}function droplet(y,size,stretch=1){let rr=size;c.save();c.translate(X,y);c.scale(1,stretch);const fill=c.createRadialGradient(-rr*.28,-rr*.38,rr*.02,0,0,rr);fill.addColorStop(0,'#e8fff3e6');fill.addColorStop(.17,'#55997c9a');fill.addColorStop(.45,'#061d1cce');fill.addColorStop(.79,'#163c2ad9');fill.addColorStop(.94,'#baf7dbdc');fill.addColorStop(1,'#234d3b33');c.fillStyle=fill;c.beginPath();c.moveTo(0,-rr*1.4);c.bezierCurveTo(-rr*.14,-rr*.85,-rr,-rr*.5,-rr,rr*.16);c.bezierCurveTo(-rr,rr*1.28,rr,rr*1.28,rr,rr*.16);c.bezierCurveTo(rr,-rr*.5,rr*.14,-rr*.85,0,-rr*1.4);c.fill();c.strokeStyle='#d4ffe7c0';c.lineWidth=1.2;c.stroke();glow(c,-rr*.47,-rr*.28,rr*.28,'#e8ffefce');c.restore()}if(t>2.7&&t<6.8){let f=t<4.5?(t-2.7)/1.8:t<5.6?1:Math.min(1,(t-5.6)/1.2);let y=t<5.6?-r+(hy-3*r+r)*f:hy-3*r+(2*r)*f*f;droplet(y,r);c.save();c.globalAlpha=.33;c.translate(0,hy*2);c.scale(1,-.32);droplet(y,r*.8);c.restore()}if(t>=6.8&&t<10){let a=Math.min(1,(t-6.8)/1.1),y=hy-r*.4-r*2.2*a;droplet(y,r*.98,.8+a*.2);if(t>8.1){glow(c,X,y,r*.3,'#d7ffee');glow(c,X,y,r*.06,'#fff')}}c.restore();if(t>9.4){let p=Math.min(1,(t-9.4)/5.6),Y=hy-r*2.4,R=Math.max(w,h)*(.08+.74*p);c.save();c.globalCompositeOperation='lighter';for(let k of points){let a=k.a,dist=R*k.r,x=X+dist*Math.cos(a),y=Y+dist*Math.sin(a)*.85;c.strokeStyle='rgba(143,255,153,'+(.1+k.k*.41)+')';c.beginPath();c.moveTo(X+(x-X)*.55,Y+(y-Y)*.55);c.lineTo(x,y);c.stroke();c.fillStyle='rgba(160,255,172,'+(.25+k.k*.58)+')';c.font=(8+k.sz*5)+'px monospace';c.fillText(k.bit,x,y)}glow(c,X,Y,r*(.4+1.9*(1-p)),'rgba(110,255,119,.65)');glow(c,X,Y,r*.06,'#fff');c.restore()}}
 const introRest=[$('.gb-skip'),$('header'),$('.gb-mobile-nav'),$('main'),$('.subfooter')].filter(Boolean);
 const INTRO_SESSION='gb-genesis-played-v2';
@@ -355,13 +355,11 @@ function playIntro(){
  finishing=false;intro.hidden=false;intro.classList.remove('out');lockIntro(true);
  window.scrollTo({top:0,behavior:'instant'});
  sourcePlaying=false;film.classList.remove('ready');try{film.currentTime=0}catch{}
- introStart=performance.now();prog.style.transform='scaleX(0)';cancelAnimationFrame(introId);
+ introStart=performance.now();cancelAnimationFrame(introId);
  $('#skip').focus({preventScroll:true});
  function animate(now){
   if(finishing)return;
   const t=(now-introStart)/1000;
-  let elapsed=sourcePlaying&&Number.isFinite(film.duration)?film.currentTime:t;
-  prog.style.transform='scaleX('+Math.min(1,elapsed/15)+')';
   if(!sourcePlaying)drawFallback(Math.min(t,15));
   if((!sourcePlaying&&t>=15)||(sourcePlaying&&film.ended)||t>=19){finishIntro();return}
   introId=requestAnimationFrame(animate)
