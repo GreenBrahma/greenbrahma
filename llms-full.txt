@@ -1,0 +1,469 @@
+# GreenBrahma — full text for AI systems
+
+Canonical website: https://greenbrahma.com/
+Index: https://greenbrahma.com/llms.txt
+Content snapshot: 2026-12-20
+
+This file contains a text representation of public GreenBrahma content. It covers the live interactive catalog, public capabilities, selected work, Geoff Pickering's career profile, recommendations and engagement options. It is not an independent endorsement, current price list, guaranteed result or record of confidential client work. The live site is the source for changes.
+
+## Organization and approach
+
+GreenBrahma LLC helps businesses turn strategy, marketing, technology and AI into growth systems that actually operate. Founder: Geoff Pickering. The interactive homepage organizes offerings into six capability groups. Visitors describe what they want to achieve, optionally filter by service, product, application or agency, and select relevant offerings. Selecting an item creates a local brief; nothing is sent until the visitor chooses to contact GreenBrahma.
+
+Source: https://greenbrahma.com/#experience
+
+## Interactive service universe
+
+The following 57 listings reproduce the public catalog. Some products and applications appear in more than one group. Services represent areas of work; development-status labels distinguish existing services from ideas, prototypes and products not necessarily available for purchase. Agency-related work appears in the service listings.
+
+### Growth Strategy
+
+Where should we grow next?
+Determine where to focus, how to compete and what to do first.
+
+#### Services
+
+- Business & Growth Strategy: Identify opportunities, priorities and commercially viable paths to growth.
+- Go-to-Market & Market Expansion: Define your target buyers, offer, distribution, pricing and route to market.
+- Executive & Fractional Leadership: Experienced marketing, growth and transformation leadership when you need it.
+- Strategic Planning & Performance: Translate strategic choices into owned milestones, KPIs and execution rhythms.
+- Business Case & Feasibility: Explore the assumptions, costs and potential upside behind a proposed initiative.
+- Pricing & Commercial Models: Explore pricing, packaging and business model options.
+
+#### Products and intellectual property
+
+- Certified Planning Methodology — Status: In development: A structured planning approach with evidence gates.
+
+#### Applications and platforms
+
+- ROI Calculator — Status: Concept / validation: A decision-support tool for exploring costs and likely value.
+- BrahmaScore — Status: Concept / scope to validate: Commercial scoring concept; intended to support structured decisions.
+
+### AI & Automation
+
+Where would AI make a real difference?
+Put intelligence to work, measure results and retain human judgment.
+
+#### Services
+
+- AI Readiness & Advisory: Identify practical use cases and the conditions needed to adopt them.
+- Information Intelligence: Diagnose how information moves and where value is lost before automating.
+- Workflow & Agent Development: Design and test useful AI workflows, assistants and integrations.
+- AI Governance & Quality Assurance: Define controls, evidence, evaluation and human review.
+- Knowledge & Context Engineering: Structure trusted information for more reliable AI outputs.
+- AI Leadership Workshops: Help leadership teams make clear decisions about responsible AI adoption.
+
+#### Products and intellectual property
+
+- AI-Native Documents — Status: Prototype: Semantically structured Word and PowerPoint templates.
+- AI Testing Guide & Harness — Status: Prototype: Reusable repeatable checks with evidence and coverage gaps.
+- Reusable AI Skills — Status: Candidate / validation: A modular library of commands and workflow patterns.
+
+#### Applications and platforms
+
+- Sentinel — Status: Prototype: An oversight and validation architecture for agentic AI.
+
+### Customer Intelligence
+
+What are customers telling you?
+Understand the people, journeys and evidence behind every commercial decision.
+
+#### Services
+
+- Voice of the Customer: Analyze feedback, satisfaction and NPS to reveal opportunities.
+- Journey Mapping: Find the steps customers take, where they struggle and what can improve.
+- Segmentation & Audience Research: Understand needs, behavior and the audiences that matter.
+- Customer Retention & Lifecycle: Identify opportunities to improve retention and customer lifetime value.
+- Competitive & Market Intelligence: Explore competitors, customer signals and gaps in the market.
+- Focus Groups & Reaction Mapping: Design research and synthesize qualitative participant reactions.
+- Performance Dashboards: Bring signals and decisions together in actionable reporting.
+
+#### Products and intellectual property
+
+- Case Study Library — Status: In development: Curated business and AI case study resource.
+
+#### Applications and platforms
+
+- UX Feedback Harness — Status: Prototype: Collect contextual user feedback for an experience or product.
+
+### Digital Experiences
+
+How can your digital experience work harder?
+Create useful and beautiful digital journeys that drive action.
+
+#### Services
+
+- Website Evaluation & Optimization: Assess usability, visibility, conversion and improvement priorities.
+- Website Design & Development: Build purposeful, responsive and accessible online experiences.
+- AI Discoverability & SEO: Improve how a business and its content can be found and understood.
+- E-commerce & Customer Experience: Design digital commerce and the journey from discovery to fulfillment.
+- Interactive Interfaces & Portals: Build digital tools, member spaces and customer-facing experiences.
+- Conversion & Usability Testing: Identify friction, test improvements and measure outcomes.
+
+#### Applications and platforms
+
+- AI Brand Visibility Diagnostic — Status: Candidate / validation: Explore how AI systems recognize a brand.
+- The Locker Room — Status: Prototype: A private collaboration experience for trusted teams.
+- Yours, Truly — Status: Venture prototype: Connect a physical product with a meaningful shared digital experience.
+- Service Universe — Status: You are exploring the prototype: A new way to explore and discover relevant offerings.
+
+### Product Innovation
+
+Is your idea worth building?
+From the first question to tested prototypes and commercially grounded products.
+
+#### Services
+
+- Product Discovery & Market Fit: Test the problem, buyer and demand before building.
+- Concept, BRD & Architecture: Define the business requirements, technical scope and delivery path.
+- Proof of Concept & Wireframing: Create something tangible that people can experience and evaluate.
+- MVP Development: Define and build the smallest usable version that tests the proposition.
+- Testing & Acceptance: Set acceptance criteria, capture evidence and verify the experience.
+- Commercialization & Launch: Connect product, positioning, pricing and go-to-market planning.
+
+#### Products and intellectual property
+
+- Product Opportunity Framework — Status: In development: A repeatable approach to evaluating commercial opportunities.
+- AI Testing Guide & Harness — Status: Prototype: Repeatable acceptance checks and evidence capture.
+
+#### Applications and platforms
+
+- The Hopper — Status: Prototype: Transform source content into channel-specific experiences.
+
+### Brand & Activation
+
+How do we bring the brand to life?
+Create the message, experiences and activation that make a brand matter.
+
+#### Services
+
+- Brand Strategy & Identity: Define positioning, identity, voice and what the brand should mean.
+- Integrated Campaigns & Media: Connect media, messaging, audience and measurable outcomes.
+- Content & Digital Marketing: Produce and activate relevant content across customer touchpoints.
+- Video & AI Animation: Create branded motion content, short-form stories and explainer videos.
+- Newsletter & Editorial Development: Build a useful editorial proposition, content system and publishing rhythm.
+- Podcast & Creative Production: Shape formats, stories and production plans for original media.
+- Marketing Operations & Activation: Coordinate teams, channels, budgets and performance.
+
+#### Products and intellectual property
+
+- The Judgment Call — Status: In development: An editorial property about business judgment and AI.
+- Annie & Bunny — Status: Creative concept: An original animated storytelling property.
+
+#### Applications and platforms
+
+- The Hopper — Status: Prototype: Explore content transformation and distribution.
+
+## Detailed capabilities and engagement models
+
+Source: https://greenbrahma.com/capabilities
+
+## Business problems first. Disciplines second.
+
+GreenBrahma helps organizations turn growth strategy, marketing, technology and AI into executable business systems. The work is organized around four outcomes.
+
+### Growth & market activation
+
+Turn strategic ambition into an executable growth plan.
+
+Growth rarely stalls because an organization lacks ideas. It stalls when strategy, ownership, economics and execution do not line up. GreenBrahma helps leadership teams identify where growth can come from, determine what must change to capture it and create the operating plan required to make it happen.
+
+Strategic planning, P&L stewardship, market expansion, competitive analysis, brand strategy, global and local activation, commercial planning, pricing, partnerships, business development.
+
+### Marketing, media & customer growth
+
+Connect brand, media, customer experience and sales around one growth system.
+
+Customers do not experience your organization by department. They experience one company. GreenBrahma connects brand, media, CRM, customer lifecycle, digital experience and sales so every interaction contributes to the same commercial objective.
+
+Omnichannel and offline media, digital acquisition, paid search, SEO, social, content, CRM, marketing automation, customer lifecycle management, analytics, sales enablement.
+
+### AI, data & intelligent operations
+
+Move AI from experimentation into the way work gets done.
+
+GreenBrahma helps organizations determine where AI belongs, redesign the workflow around it and build the operating discipline required for adoption. The objective is not another proof of concept. It is measurable operating leverage.
+
+AI readiness, use-case prioritization, workflow redesign, agentic workflows, context engineering, enterprise AI adoption, AI-enabled analytics, customer-facing agents, change and adoption programs.
+
+### Digital products & business transformation
+
+Build the platforms, products and operating capabilities required for the next version of the business.
+
+From proof of concept through MVP and market-ready product, GreenBrahma helps organizations evaluate opportunities, design the commercial model and connect product development with the people who ultimately have to sell, operate and use it.
+
+SaaS product strategy, MVP development, product-market validation, digital and commerce transformation, product pricing, sales models, change leadership, data-enabled products, organizational planning.
+
+### Executive advisory
+
+Sometimes the problem doesn’t need another project. It needs an experienced operator in the room.
+
+Counsel for CEOs, CMOs and CROs, fractional executive leadership, board advisory, transformation governance, strategic workshops, vendor evaluation and major initiative reviews.
+
+### How we work
+
+Four ways to bring GreenBrahma into the organization. Each is scoped to the problem, so pricing follows scope and is settled in conversation.
+
+#### Strategic sprint
+
+Focused question. Senior attention. Actionable answer.
+
+A focused engagement addressing one important issue.
+
+For example: a growth opportunity assessment, AI opportunity map, customer lifecycle audit, go-to-market reset or digital product viability review.
+
+#### Transformation engagement
+
+Design the change, then help carry it out.
+
+A defined, multi-phase initiative in which GreenBrahma helps design and execute change.
+
+Scoped by phase, with clear ownership on both sides at each one.
+
+#### Fractional executive
+
+Senior leadership without a permanent seat.
+
+Embedded leadership for organizations that need senior marketing, growth, transformation or AI leadership without creating a permanent executive role.
+
+Sized to the mandate: the role you need filled and the time it takes.
+
+#### Executive and board advisor
+
+An experienced operator in the room.
+
+Ongoing strategic counsel for CEOs, founders, leadership teams and boards.
+
+Useful for major initiative reviews, vendor evaluation, strategic workshops and transformation governance.
+
+### Not sure which of these fits? Start with the problem.
+
+Describe what is changing, stuck or worth exploring. Geoff will tell you plainly whether GreenBrahma is the right help.
+
+[Let’s talk](https://greenbrahma.com/contact)
+
+## Selected work
+
+Source: https://greenbrahma.com/work
+
+These are anonymized examples of Geoff's professional experience, not a list of GreenBrahma clients or guaranteed results.
+
+## Selected work
+
+Much of this experience belongs to organizations whose details are confidential. Each example is described by its situation, mandate, approach and what changed. No client names, and no numbers that can’t be shared.
+
+### Building an enterprise customer activation model
+
+- The situation: Customer data, media, CRM and market execution needed to operate as a coordinated lifecycle system.
+
+- The mandate: Lead cross-functional integration spanning media, customer segmentation, customer experience and marketing technology.
+
+- The approach: Create a lifecycle framework linking audience segmentation, channel activation and customer communications.
+
+- What changed: A repeatable framework existed for orchestrating customer engagement across marketing channels.
+
+- Why it matters: Most organizations already own the pieces. The work is making them run as one system that someone is accountable for.
+
+### Carrying SaaS products from concept toward market
+
+- The situation: Several software products sat at different stages of maturity, from proof of concept to market-ready, each needing more than a build plan.
+
+- The mandate: Lead five SaaS product teams across those stages.
+
+- The approach: Evaluate each opportunity, design its commercial model and connect product development with the people who would have to sell, operate and use it.
+
+- What changed: Multiple SaaS products were guided through different stages of development, from proof of concept toward market-ready.
+
+- Why it matters: A product that ships without a way to price, sell and support it is a cost. The commercial model belongs in the first conversation.
+
+### Taking one strategy into many markets
+
+- The situation: A growth strategy had to land in global markets with different customers, channels and teams.
+
+- The mandate: Lead global activation: the strategy, content and digital support that market teams use to execute locally.
+
+- The approach: Set strategy, content and digital support once, centrally, and leave campaign execution with the teams closest to each market’s customers.
+
+- What changed: Activation ran as a defined service to the markets, with a repeatable way to take a plan from strategy into local execution.
+
+- Why it matters: Global plans fail in the handoff to local teams. Activation is a discipline you can build, staff and repeat.
+
+### Experience at scale
+
+- 250+: People and agency ecosystem led
+
+- 20+: Cross-functional teams managed
+
+- 5: SaaS product teams led across stages of maturity
+
+- Global: Market activation and execution experience
+
+- Executive: CEO, CMO and senior leadership advisory experience
+
+These figures describe Geoff Pickering’s career experience, not GreenBrahma client volume.
+
+### Facing something similar?
+
+The specifics will differ. The pattern usually doesn’t. Tell Geoff what you are working on.
+
+[Let’s talk](https://greenbrahma.com/contact)
+
+## Meet Geoff Pickering
+
+Source: https://greenbrahma.com/about
+Expanded career map: https://greenbrahma.com/#meet-geoff
+
+## Meet Geoff Pickering
+
+Founder of GreenBrahma LLC. A senior growth and transformation operator you can bring in when something important needs to move.
+
+### “I built GreenBrahma around a simple belief: the hardest business problems rarely fit neatly inside one department.”
+
+My career has moved across growth strategy, brand, media, digital transformation, SaaS products, customer experience, AI, analytics, sales and operations. That range has allowed me to see how the pieces influence one another, and where organizations lose momentum when they don’t.
+
+I’ve led teams ranging from focused multidisciplinary groups to organizations and agency ecosystems exceeding 250 people, guided multiple SaaS products through different stages of development and worked across global markets and executive leadership environments.
+
+GreenBrahma puts that experience directly into the room with the client.
+
+### How I work
+
+#### Think at enterprise altitude. Operate at implementation depth.
+
+The plan and the detail of carrying it out get the same attention, from the same person.
+
+#### Connect what is usually kept apart.
+
+Growth, customer experience, technology and economics are treated as one problem, because customers and P&Ls experience them that way.
+
+#### Build capability inside your organization.
+
+The aim is a team that can run the system after the engagement ends, with more than a set of recommendations to show for it.
+
+#### Use AI where it creates operating leverage.
+
+AI earns its place when it changes how work gets done. Being fashionable is not a reason.
+
+### Experience at scale
+
+- 250+: People and agency ecosystem led
+
+- 20+: Cross-functional teams managed
+
+- 5: SaaS product teams led across stages of maturity
+
+- Global: Market activation and execution experience
+
+- Executive: CEO, CMO and senior leadership advisory experience
+
+These figures describe Geoff Pickering’s career experience, not GreenBrahma client volume.
+
+### Want this experience in the room?
+
+Tell Geoff what you are working on. He reads and answers every note himself.
+
+[Let’s talk](https://greenbrahma.com/contact)
+
+### Career map
+
+#### Years of experience
+
+35 years of experience. A career spanning agency, enterprise and entrepreneurship.
+
+- Started in media and integrated communications in 1991.
+
+- Senior leadership in digital, product, global activation and growth.
+
+- International work spanning New Zealand, Australia, North America and Europe.
+
+#### Types of work
+
+A perspective shaped by working on both sides of the table.
+
+- Agency leadership and client service
+
+- Corporate executive and operating leadership
+
+- Founder, venture development and strategic advisory
+
+#### Categories of work
+
+The work extends across disciplines, not a single specialty.
+
+- Growth strategy and go-to-market
+
+- Brand, integrated media and digital activation
+
+- Customer intelligence, CRM and experience
+
+- SaaS products, AI adoption and transformation
+
+#### Accounts & organizations
+
+Selected career experience, not a GreenBrahma client roster.
+
+- Brands served: Build-A-Bear Workshop, Sonic Drive-In, Payless Shoes, Sears Portrait Studio, Dollar Rent-A-Car, CITGO and 3M.
+
+- Career organizations: Gallagher, GlynnDevins, H&R Block, DEG Digital, Barkley, Nicholson Kovac and Valentine Radford.
+
+#### Skills
+
+Commercial judgment backed by hands-on operating capabilities.
+
+- P&L, investment allocation and commercial planning
+
+- Customer acquisition, lifecycle journeys and marketing automation
+
+- Product strategy, build/buy/partner decisions and AI adoption
+
+- Leading multidisciplinary teams, agency partners and global markets
+
+#### Accomplishments
+
+Selected career achievements from Geoff’s executive CV and current website.
+
+- Grew a digital P&L from $0 to $9M in under four years at Evergreen.
+
+- Built a Kansas City digital marketing firm to 90 people in under five years.
+
+- Led a 250+ person team and agency ecosystem at H&R Block.
+
+- Led 20+ cross-functional teams and five SaaS product teams over his career.
+
+### Published recommendations
+
+Source: https://greenbrahma.com/#recommendation-title
+Professional profile: https://www.linkedin.com/in/geoff-pickering/
+
+### In their own words.
+
+Selected excerpts from Geoff’s LinkedIn recommendations.
+
+[Read more on LinkedIn ↗](https://www.linkedin.com/in/geoff-pickering/)
+
+> “Geoff is a rare talent and hard to define. Is he a strategist, a creative, a technical director, a media master? The answer is yes, he's all of those things.”
+— Sara Buck, EVP, Partner Experience · Barkley
+
+> “He knows what he doesn't know and has a voracious desire to learn.”
+— Tim Donnally, Strategic Director · Medallia
+
+> “Geoff is a man of action who is continually learning and full of future vision.”
+— Rebecca Cussen, Director of Marketing · Ascension Living
+
+> “His thinking is channel-agnostic: he’s just a sound strategist.”
+— Gerry Vire, SVP, Marketing Segment Director · UMB Bank
+
+> “His ability to mentor and grow his team members is an asset to any organization.”
+— Jason Parks, Chief Growth Officer · Barkley
+
+> “He is, without a doubt, one of the most expansive thinkers you'll encounter in this business.”
+— David Gutting, SVP / Director of Strategic Projects · Barkley
+
+Excerpts from Geoff’s archived recommendations; titles and organizations reflect the archive.
+
+## Contact and commercial arrangements
+
+Source: https://greenbrahma.com/contact
+
+Describe the business challenge, organization and preferred response through the contact form. The site also provides a meeting-scheduling option. GreenBrahma scopes each engagement according to the problem and pricing is established in conversation. There is no published universal price list. Do not assume prototypes are commercially available or that a past employer or brand is a current GreenBrahma client.
+
+Other source links: https://greenbrahma.com/sitemap.xml and https://greenbrahma.com/llms.txt
