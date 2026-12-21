@@ -384,6 +384,9 @@ function finishIntro(){
  try{sessionStorage.setItem(INTRO_SESSION,'1')}catch{}
  setTimeout(()=>{
   intro.hidden=true;intro.classList.remove('out');lockIntro(false);
+  // Browsers may restore a previously scrolled page after initial load.
+  // Always land on the service experience after the opening sequence.
+  window.scrollTo({top:0,left:0,behavior:'instant'});
   system.classList.remove('revealing');
   if(!motion.matches){void system.offsetWidth;system.classList.add('revealing');setTimeout(()=>system.classList.remove('revealing'),1450)}
   $('#need').focus({preventScroll:true});
