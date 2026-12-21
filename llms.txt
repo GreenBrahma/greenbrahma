@@ -24,11 +24,9 @@
 
 ## Evidence and expertise
 
-- [Selected work](https://greenbrahma.com/#selected-work): Three anonymized case studies concerning an enterprise customer activation model, SaaS product development and global market activation.
-- [Selected work page](https://greenbrahma.com/work): Case studies and context.
-- [Meet Geoff](https://greenbrahma.com/#meet-geoff): 35 years of career experience, types of work, categories of work, organizations, skills and accomplishments.
-- [About Geoff](https://greenbrahma.com/about): Approach, leadership experience and qualifications.
-- [Recommendations](https://greenbrahma.com/#recommendation-title): Selected attributed excerpts from archived LinkedIn recommendations.
+- [Selected work](https://greenbrahma.com/work): Three anonymized case studies concerning an enterprise customer activation model, SaaS product development and global market activation.
+- [Meet Geoff](https://greenbrahma.com/about): Interactive career map, leadership experience, types and categories of work, organizations, skills, accomplishments and recommendations.
+- [Recommendations](https://greenbrahma.com/about#recommendation-title): Selected attributed excerpts from archived LinkedIn recommendations.
 
 ## Important context
 

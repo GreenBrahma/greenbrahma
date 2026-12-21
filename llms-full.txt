@@ -311,7 +311,7 @@ The specifics will differ. The pattern usually doesn’t. Tell Geoff what you ar
 ## Meet Geoff Pickering
 
 Source: https://greenbrahma.com/about
-Expanded career map: https://greenbrahma.com/#meet-geoff
+Expanded career map: https://greenbrahma.com/about#map-title
 
 ## Meet Geoff Pickering
 
@@ -431,7 +431,7 @@ Selected career achievements from Geoff’s executive CV and current website.
 
 ### Published recommendations
 
-Source: https://greenbrahma.com/#recommendation-title
+Source: https://greenbrahma.com/about#recommendation-title
 Professional profile: https://www.linkedin.com/in/geoff-pickering/
 
 ### In their own words.
